@@ -1,0 +1,15 @@
+/* css styles */
+
+/* Teaching page: the award box (::: award in teaching.qmd).
+   Colors come from the Cosmo theme's primary blue, so it follows a theme change. */
+.award {
+  border-left: 4px solid var(--bs-primary);
+  background-color: rgba(var(--bs-primary-rgb), 0.08);
+  border-radius: 0 0.375rem 0.375rem 0;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0 2rem;
+}
+
+.award p {
+  margin-bottom: 0;   /* no extra space under the one line of text */
+}

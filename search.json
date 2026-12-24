@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Wei Xiao",
+    "section": "",
+    "text": "I am a professor of economics at Binghamton University."
+  },
+  {
+    "objectID": "index.html#fields-of-interests",
+    "href": "index.html#fields-of-interests",
+    "title": "Wei Xiao",
+    "section": "Fields of interests:",
+    "text": "Fields of interests:\n\nMacroeconomics\nBehavioral economics and Experimental Economics\nMonetary Theory and Policy"
+  },
+  {
+    "objectID": "index.html#courses-i-taught",
+    "href": "index.html#courses-i-taught",
+    "title": "Wei Xiao",
+    "section": "Courses I taught:",
+    "text": "Courses I taught:\n\nMonetary Theory and Policy (PhD)\nAdvanced Macroeconomic Theory (PhD)\nEconomic Analysis with Python\nMonetary Economics\nMacroeconomic Theory"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Wei Xiao",
+    "section": "Contact",
+    "text": "Contact\nDepartment of Economics, Binghamton University, PO Box 6000, Binghamton, NY 13902-6000."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Chancellor's Award for Excellence in Teaching, 2016–2017 academic year.\n\n\nEcon 416. Economic Analysis with Python\nThis course teaches the fundamentals of Python and applies them to problems in economics and finance. Topics include: collections, control flow, functions, classes, NumPy, Pandas, data visualization, and time series techniques. These skills are used to analyze problems from macroeconomics, behavioral economics, finance, and experimental economics.\n\n\nEcon 362. Macroeconomic Theory\nA required course for economics majors covering national income, unemployment, booms and recessions, and analysis of the government's economic policies. Prerequisites: C or better in Econ 162 and Econ 160. Textbook: N. Gregory Mankiw, Macroeconomics (latest edition).\n\n\nEcon 450. Monetary Theory\nAn elective covering money, interest rates, financial markets, and Federal Reserve monetary policy. Prerequisites: C or better in Econ 360 and 362, statistics, and college-level calculus. Textbook: Frederic S. Mishkin, The Economics of Money, Banking, and Financial Markets (latest edition).\n\n\nEcon 613. Macroeconomic Theory I (PhD)\nA core PhD course providing rigorous analysis of dynamic and intertemporal macroeconomics with explicit microeconomic foundations. A strong background in microeconomics and mathematics is required.\n\n\nEcon 633. Advanced Macroeconomics / Monetary Theory (PhD)\nRequired for the macroeconomics PhD field. Topics include dynamic general equilibrium models, monetary and fiscal policy analysis, rational expectations vs. bounded rationality and learning, behavioral macroeconomics, and model simulation with computers."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "\"Heuristic Macroeconomic Expectations\" with Yangyang Ji. Journal of Economic Behavior and Organization 248, 107669, 2026. PDF\n\"Downward Wage Rigidity at the Zero Lower Bound\" with Yangyang Ji. The B.E. Journal of Macroeconomics 26(1), 45–76, 2026. PDF\n\"Initial Anchors and Limited Information in Learning-to-forecast Experiments\" Journal of Economic Behavior and Organization, 225, 192–227, 2024. PDF\n\"Understanding Probabilistic Expectations — a Behavioral Approach\" Journal of Economic Dynamics and Control, 2022. PDF\n\"A Note on the Slope of the Aggregate Demand Curve at the Zero-lower-bound\" with Yangyang Ji. Macroeconomic Dynamics, 2020. PDF\n\"Was the New Deal Expansionary?\" with Yangyang Ji. Economics Letters, Vol. 184, 2019. PDF\n\"Bounded Rationality and the Ineffectiveness of Big-Bush Policies\" with Junyi Xu. The B.E. Journal of Macroeconomics, 19(2), 2018. PDF\n\"Instability of Sunspot Equilibria in Real Business Cycle Models Under Infinite Horizon Learning\" with Yangyang Ji. Macroeconomic Dynamics, 2017. PDF\n\"Government Purchase Multipliers and the Zero Lower Bound\" with Yangyang Ji. Journal of Macroeconomics 48, 87–100, 2016. PDF\n\"News, Housing Boom-Bust Cycles, and Monetary Policy\" with Birol Kanik. International Journal of Central Banking 10(4), 249–298, 2014. PDF\n\"Expectations and Optimal Monetary Policy: A Stability Problem Revisited\" with Junyi Xu. Economics Letters 124(2), 296–299, 2014. PDF\n\"Learning About Monetary Policy Rules When the Housing Market Matters\" Journal of Economic Dynamics and Control 37(3), 500–515, 2013. PDF\n\"End of Double Taxation: Is the Policy Better When Announced?\" with Nazneen Ahmad. Journal of Policy Modeling 35(6), 928–942, 2013. PDF\n\"Investment and Monetary Policy: Determinacy and Learnability of Equilibrium\" with John Duffy. Journal of Money, Credit, and Banking 43(5), 959–992, 2011. PDF\n\"Increasing Returns and the Design of Interest Rate Rules\" Macroeconomic Dynamics 12(1), 22–49, 2008. PDF\n\"The Value of Interest Rate Stabilization Policies When Agents Are Learning\" with John Duffy. Journal of Money, Credit, and Banking 39(8), 2041–2056, 2007. PDF\n\"Instability of Sunspot Equilibria in One Sector RBC Models under Adaptive Learning\" with John Duffy. Journal of Monetary Economics 54(3), 879–903, 2007. PDF\n\"Prospect Theory and the Welfare Cost of Business Cycles\" with Nazneen Ahmad. Southwestern Journal of Economics 10(1), 1–24, 2007. PDF\n\"Can Indeterminacy Resolve the Cross-Country Correlation Puzzle?\" Journal of Economic Dynamics and Control 28(12), 2341–2366, 2004. PDF\n\"Explaining Speculative Expansions\" Contributions to Macroeconomics 4(1), article 7, 2004. PDF\n\"Roundtable on Chinese Economic Statistics Introduction\" with Thomas G. Rawski. China Economic Review 12(4), 298–302, 2001. PDF"
+  }
+]
