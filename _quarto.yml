@@ -1,0 +1,24 @@
+project:
+  type: website
+
+website:
+  title: Wei Xiao
+  site-url: https://weix1996.github.io
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: files/cv.pdf
+        text: CV (PDF)
+  page-footer:
+    center: "Last updated December 2026"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

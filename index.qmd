@@ -1,0 +1,36 @@
+---
+title: "Wei Xiao"
+subtitle: "Professor of Economics, Binghamton University"
+image: images/portrait.jpg
+image-alt: "Portrait of Wei Xiao"
+about:
+  template: trestles
+  image-width: 15em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:wxiao@binghamton.edu
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/wei-xiao-97174035/
+---
+
+I am a professor of [economics](https://www.binghamton.edu/economics/) at Binghamton University. 
+
+## Fields of interests:
+
+* Macroeconomics
+* Behavioral economics and Experimental Economics
+* Monetary Theory and Policy
+
+## Courses I taught:
+
+* Monetary Theory and Policy (PhD)
+* Advanced Macroeconomic Theory (PhD)
+* Economic Analysis with Python
+* Monetary Economics
+* Macroeconomic Theory
+
+## Contact
+
+Department of Economics, Binghamton University, PO Box 6000, Binghamton, NY 13902-6000.
